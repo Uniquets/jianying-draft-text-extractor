@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jianying Draft Text Extractor"
+  short_description: "Extract draft scripts and analyze copy style."
+  default_prompt: "Use $jianying-draft-text-extractor to extract my latest 20 Jianying draft scripts, analyze my writing style, and ask whether I want a similar rewrite."
